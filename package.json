@@ -1,0 +1,17 @@
+{
+  "name": "steadypulse-equities-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Low-volatility MPPM(gamma=10) US equities trading bot for predicted.gg and make.fun predicted-stocks-week-01.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "sandbox": "node main.ts",
+    "bind": "node src/bind.mjs",
+    "bot": "node src/bot.mjs",
+    "test": "node --test tests/strategy.test.mjs",
+    "backtest": "node tests/backtest.mjs"
+  }
+}

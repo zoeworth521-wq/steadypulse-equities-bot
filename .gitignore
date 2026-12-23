@@ -1,0 +1,20 @@
+# Environment and local secrets (never commit API keys or wallet files)
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*keypair*
+credentials*.json
+
+# Runtime state, logs, and test outputs
+runtime/
+logs/
+output/
+out/
+out1/
+out2/
+*.log
+*.tar.gz
+node_modules/
+.DS_Store
